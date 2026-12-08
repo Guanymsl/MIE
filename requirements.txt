@@ -1,0 +1,15 @@
+torch==2.11.0
+torchaudio
+numpy==1.26.4
+librosa==0.10.2.post1
+amt-tools==0.3.2
+mirdata==0.3.9
+mir_eval==0.7
+resampy==0.4.3
+xmltodict
+gdown>=6.3,<7
+pyguitarpro
+dawdreamer
+pedalboard
+git+https://github.com/cwitkowitz/guitar-transcription-with-inhibition@main
+git+https://github.com/cwitkowitz/guitar-transcription-continuous@main
